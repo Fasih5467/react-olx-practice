@@ -11,7 +11,6 @@ function App() {
        <Provider store={Store}>
         <Router />
        </Provider>
-       <h1>fasi</h1>
       </div>
       
     </>
