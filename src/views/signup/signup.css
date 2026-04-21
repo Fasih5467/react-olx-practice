@@ -1,0 +1,31 @@
+.container-signup {
+    width: 60vh;
+    height: 65vh;
+    text-align: center;
+    border: 1px solid black;
+    margin: auto;
+    margin-top: 10%;
+    border-radius: 20px;
+}
+.input-sign {
+    width: 50vh;
+    height: 5vh;
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 0px 10px;
+
+}
+.btn-sign{
+    width: 50vh;
+    height: 6vh;
+    background-color: lightblue;
+    color: white;
+    border-radius: 10px;
+}
+.input-sign:hover{
+    border: none;
+    border-bottom: 1px solid black;
+}
+.input-sign:focus{
+    outline: none;
+}

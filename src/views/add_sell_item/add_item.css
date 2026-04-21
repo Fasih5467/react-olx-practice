@@ -1,0 +1,23 @@
+.form {
+    width: 800PX;
+    height: 270px;
+    box-shadow: 10px 10px 10px 10px gray;
+    margin: auto;
+    margin-top: 120px;
+    padding: 10px;
+    text-align: center;
+}
+.input_add_item {
+    width: 200px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+.btn{
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: rgb(67, 187, 227);
+    color: white;
+}

@@ -1,0 +1,49 @@
+.container-single-product {
+    margin: 150px 140px;
+    display: flex;
+    flex-wrap:wrap;
+  
+}
+
+.single-image{
+    width: 60%;
+    height: 70vh;
+    border-radius: 5px;
+    overflow: hidden;
+    display: inline-block;
+    border : 1px solid rgb(178, 172, 172);
+    border-radius: 5px;
+}
+.single-text {
+    width: 57%;
+    margin-top:20px;
+    border : 1px solid rgb(178, 172, 172);
+    border-radius: 5px;
+    padding: 18px;
+}
+.btn-detail {
+    width: 100px;
+    height: 50px;
+    margin-top: 140px;
+    
+}
+.right-box{
+    display:inline-block;
+    width: 390px;
+    border-radius: 5px;
+    margin:0px 23px;
+    padding: 20px;
+    float:right;
+    border : 1px solid rgb(178, 172, 172);
+}
+.btn-chat {
+    width: 400px;
+    height: 50px;
+    font-size: 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+.icons{
+    width: 30px;
+    height: 30px;
+}

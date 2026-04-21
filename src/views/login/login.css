@@ -1,0 +1,31 @@
+.container {
+    width: 60vh;
+    height: 50vh;
+    text-align: center;
+    border: 1px solid black;
+    margin: auto;
+    margin-top: 10%;
+    border-radius: 20px;
+}
+.input-log {
+    width: 50vh;
+    height: 5vh;
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 0px 10px;
+
+}
+.btn-log{
+    width: 50vh;
+    height: 6vh;
+    background-color: lightblue;
+    color: white;
+    border-radius: 10px;
+}
+.input-log:hover {
+    border: none;
+    border-bottom: 1px solid black;
+}
+.input-log:focus{
+    outline: none;
+}
